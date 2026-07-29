@@ -14,7 +14,7 @@ class RegisterView(generic.CreateView):
     template_name = 'registration/register.html'
     success_url = reverse_lazy('login')
 
-class PostListView(generic.CreateView):
+class PostListView(generic.ListView):
     model = Post
     template_name = 'home.html'
     context_object_name = 'posts'
